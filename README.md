@@ -61,8 +61,6 @@ The original analysis was conducted in R. Interactive probability estimates were
 - **HTML and CSS:** Website structure and visual design
 - **GitHub Pages:** Website hosting
 
-The visual design draws inspiration from The Pudding's interactive editorial storytelling, incorporating retro typography, pixel art, and reader participation.
-
 ## Run locally
 
 Clone the repository and start a local server:
@@ -74,7 +72,3 @@ python3 -m http.server 8000
 ```
 
 Open `http://localhost:8000` in your browser.
-
-## Project background
-
-This interactive story was adapted from a collaborative graduate statistics research project at Duke University, with the goal of making statistical modeling and its findings accessible to a broader audience.
